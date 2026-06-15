@@ -344,7 +344,11 @@
         <div style="position:relative;">
           <div style="font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#C9A86C;font-weight:600;margin-bottom:20px;">Contattaci</div>
           <h2 style="font-family:'Cormorant Garamond',serif;font-weight:500;color:#FBF6EC;font-size:clamp(34px,4.6vw,56px);line-height:1.02;margin:0;">Raccontaci<br>il tuo evento.</h2>
-          <p style="font-size:16px;line-height:1.7;color:rgba(245,237,224,0.72);margin:22px 0 38px;max-width:380px;">Scrivici su WhatsApp con tipo di evento, data e numero di ospiti: ti rispondiamo con un preventivo su misura.</p>
+          <p style="font-size:16px;line-height:1.7;color:rgba(245,237,224,0.72);margin:22px 0 24px;max-width:380px;">Scrivici su WhatsApp con tipo di evento, data e numero di ospiti: ti rispondiamo con un preventivo su misura.</p>
+          <div style="display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin:0 0 30px;padding:9px 17px;background:rgba(201,168,108,0.10);border:1px solid rgba(201,168,108,0.30);border-radius:100px;">
+            <span style="width:8px;height:8px;border-radius:50%;background:#C9A86C;box-shadow:0 0 0 4px rgba(201,168,108,0.16);"></span>
+            <span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#E7D8B8;font-weight:600;">Disponibilità limitata per la stagione</span>
+          </div>
           <a href="https://wa.me/3935151702003?text=Ciao%2C%20vorrei%20informazioni%20su%20Luxury%20Garden%20per%20un%20evento.%0ATipo%20di%20evento%3A%20%0AData%3A%20%0ANumero%20ospiti%3A%20" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:11px;align-self:flex-start;font-size:14px;letter-spacing:.06em;font-weight:600;color:#143025;background:#C9A86C;padding:15px 26px;border-radius:2px;text-decoration:none;transition:background .25s ease,transform .25s ease;" style-hover="background:#E0C088;transform:translateY(-1px);">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="#143025"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2 .9.6 1.4.8 1.7.9.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.3.1.7-.1 1Z"/></svg>
             Scrivici su WhatsApp
@@ -499,67 +503,7 @@
     </div>
   </sc-if>
 
-  <sc-if value="{{ showScarcity }}" hint-placeholder-val="{{ false }}">
-    <div onClick="{{ closePopup }}" style="position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(10,26,20,0.6);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);animation:lgFadeIn .35s ease;">
-      <div onClick="{{ stop }}" style="position:relative;width:100%;max-width:440px;background:linear-gradient(160deg,#1B4332,#102219);border-radius:12px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,0.5);animation:lgPopIn .5s cubic-bezier(.2,.85,.25,1);text-align:center;padding:46px 36px 38px;">
-        <div style="position:absolute;top:-50px;right:-50px;width:170px;height:170px;border:1px solid rgba(201,168,108,0.18);border-radius:50%;"></div>
-        <button onClick="{{ closePopup }}" aria-label="Chiudi" style="position:absolute;top:14px;right:14px;z-index:2;width:34px;height:34px;border-radius:50%;background:rgba(245,237,224,0.12);border:none;color:#F5EDE0;font-size:18px;line-height:1;cursor:pointer;">×</button>
-        <div style="position:relative;display:inline-flex;align-items:center;gap:9px;background:rgba(201,168,108,0.16);border:1px solid rgba(201,168,108,0.35);padding:8px 16px;border-radius:100px;margin-bottom:26px;">
-          <span style="width:8px;height:8px;border-radius:50%;background:#C9A86C;animation:lgPulse 1.8s infinite;"></span>
-          <span style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#E7D8B8;font-weight:600;">Ultimi posti</span>
-        </div>
-        <div style="position:relative;font-family:'Cormorant Garamond',serif;font-size:84px;line-height:0.9;color:#C9A86C;font-weight:600;">3</div>
-        <h3 style="position:relative;font-family:'Cormorant Garamond',serif;font-weight:500;color:#FBF6EC;font-size:30px;line-height:1.12;margin:8px 0 14px;">date libere<br>per questo fine settimana</h3>
-        <p style="position:relative;font-size:15px;line-height:1.65;color:rgba(245,237,224,0.74);margin:0 0 28px;">Il giardino va a ruba. Assicurati il tuo angolo prima che le date si esauriscano — bloccarla non costa nulla.</p>
-        <a href="https://wa.me/3935151702003?text=Ciao%2C%20ho%20visto%20che%20avete%20pochi%20posti%20liberi%20questo%20fine%20settimana.%20Vorrei%20bloccare%20una%20data%20a%20Luxury%20Garden.%0ATipo%20di%20evento%3A%20%0ANumero%20ospiti%3A%20" target="_blank" rel="noopener noreferrer" onClick="{{ closePopup }}" style="position:relative;display:flex;align-items:center;justify-content:center;gap:10px;font-size:14px;letter-spacing:.06em;font-weight:600;color:#143025;background:#C9A86C;padding:16px 24px;border-radius:3px;text-decoration:none;transition:background .25s ease;" style-hover="background:#E0C088;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="#143025"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2 .9.6 1.4.8 1.7.9.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.3.1.7-.1 1Z"/></svg>
-          Blocca la tua data
-        </a>
-        <button onClick="{{ closePopup }}" style="position:relative;display:block;width:100%;margin-top:12px;background:none;border:none;font-family:'DM Sans',sans-serif;font-size:13.5px;color:rgba(245,237,224,0.5);cursor:pointer;padding:6px;">No grazie, ci penso</button>
-      </div>
-    </div>
-  </sc-if>
 
-  <sc-if value="{{ showNews }}" hint-placeholder-val="{{ false }}">
-    <div onClick="{{ closePopup }}" style="position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(10,26,20,0.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);animation:lgFadeIn .35s ease;">
-      <div onClick="{{ stop }}" style="position:relative;width:100%;max-width:460px;background:#FBF6EC;border-radius:12px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,0.42);animation:lgPopIn .5s cubic-bezier(.2,.85,.25,1);">
-        <button onClick="{{ closePopup }}" aria-label="Chiudi" style="position:absolute;top:13px;right:13px;z-index:2;width:34px;height:34px;border-radius:50%;background:rgba(20,48,37,0.12);border:none;color:#143025;font-size:18px;line-height:1;cursor:pointer;">×</button>
-        <div style="height:6px;background:linear-gradient(90deg,#C9A86C,#E0C088,#C9A86C);"></div>
-        <div style="padding:34px 36px 38px;">
-          <sc-if value="{{ newsNotSent }}" hint-placeholder-val="{{ true }}">
-            <div>
-              <div style="display:flex;align-items:center;gap:11px;margin-bottom:14px;">
-                <span style="width:26px;height:1px;background:#C9A86C;"></span>
-                <span style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#B08D4F;font-weight:600;">Aggiornamenti &amp; promozioni</span>
-              </div>
-              <h3 style="font-family:'Cormorant Garamond',serif;font-weight:600;color:#143025;font-size:32px;line-height:1.06;margin:0 0 12px;">Resta nel giardino</h3>
-              <p style="font-size:15px;line-height:1.64;color:#5d574d;margin:0 0 14px;">Lascia i tuoi dati e ricevi in anteprima promozioni esclusive e i prossimi eventi che organizziamo ogni settimana.</p>
-              <p style="display:flex;align-items:flex-start;gap:9px;font-size:14.5px;line-height:1.5;color:#143025;background:rgba(201,168,108,0.16);border-radius:6px;padding:13px 15px;margin:0 0 24px;font-weight:500;">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B08D4F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:1px;"><path d="M20 6 9 17l-5-5"/></svg>
-                Per te, subito, un invito speciale per questo fine settimana.
-              </p>
-              <form onSubmit="{{ submitNews }}" style="display:flex;flex-direction:column;gap:13px;">
-                <input id="lgNewsNome" type="text" placeholder="Nome" style="width:100%;font-family:'DM Sans',sans-serif;font-size:15.5px;color:#2A2A2A;background:#fff;border:1px solid rgba(20,48,37,0.14);border-radius:4px;padding:14px 15px;outline:none;transition:border-color .2s ease;" style-focus="border-color:#C9A86C;">
-                <input id="lgNewsEmail" type="email" placeholder="La tua email" style="width:100%;font-family:'DM Sans',sans-serif;font-size:15.5px;color:#2A2A2A;background:#fff;border:1px solid rgba(20,48,37,0.14);border-radius:4px;padding:14px 15px;outline:none;transition:border-color .2s ease;" style-focus="border-color:#C9A86C;">
-                <button type="submit" style="display:flex;align-items:center;justify-content:center;gap:9px;font-size:14px;letter-spacing:.06em;font-weight:600;color:#FBF6EC;background:#143025;border:none;padding:16px 24px;border-radius:4px;cursor:pointer;transition:background .25s ease;" style-hover="background:#1B4332;">Voglio l'invito</button>
-              </form>
-              <p style="font-size:12px;line-height:1.5;color:#9a9388;margin:13px 0 0;text-align:center;">Confermando ti scriviamo su WhatsApp. Niente spam, promesso.</p>
-            </div>
-          </sc-if>
-          <sc-if value="{{ newsSent }}" hint-placeholder-val="{{ false }}">
-            <div style="text-align:center;padding:18px 0 8px;">
-              <div style="width:62px;height:62px;border-radius:50%;background:rgba(201,168,108,0.2);display:flex;align-items:center;justify-content:center;margin:0 auto 22px;">
-                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B08D4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-              </div>
-              <h3 style="font-family:'Cormorant Garamond',serif;font-weight:600;color:#143025;font-size:30px;line-height:1.1;margin:0 0 12px;">Grazie!</h3>
-              <p style="font-size:15px;line-height:1.6;color:#5d574d;margin:0 0 26px;">A breve ti scriviamo con il tuo invito per questo fine settimana e i prossimi aggiornamenti.</p>
-              <button onClick="{{ closePopup }}" style="font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:#143025;background:#C9A86C;border:none;padding:13px 28px;border-radius:3px;cursor:pointer;">Chiudi</button>
-            </div>
-          </sc-if>
-        </div>
-      </div>
-    </div>
-  </sc-if>
 
 </div>
 </x-dc>
@@ -593,6 +537,8 @@ class Component extends DCLogic {
         }
       }
       if(heroImg){ heroImg.style.transform='translateY('+(y*0.16)+'px) scale(1.08)'; }
+      const docH=(document.documentElement.scrollHeight||0)-window.innerHeight;
+      if(docH>200 && (y/docH)>=0.6) this.maybeQuote();
     };
     window.addEventListener('scroll',onScroll,{passive:true});
     onScroll();
@@ -604,46 +550,33 @@ class Component extends DCLogic {
     document.querySelectorAll('[data-reveal]').forEach(el=>io.observe(el));
     this._io=io;
 
-    this._timers.push(setTimeout(()=>this.requestPopup('quote'), 5000));
-    this._timers.push(setTimeout(()=>this.requestPopup('scarcity'), 30000));
-    this._timers.push(setTimeout(()=>this.requestPopup('news'), 70000));
-    this._onExit=(e)=>{ if(e.clientY<=0 && (e.relatedTarget==null)){ this.requestPopup('news'); } };
-    document.addEventListener('mouseout', this._onExit);
+    this._isMobile = window.matchMedia('(max-width: 768px)').matches || ('ontouchstart' in window);
+    this._timers.push(setTimeout(()=>this.maybeQuote(), 45000));
+    if(!this._isMobile){
+      this._onExit=(e)=>{ if(e.clientY<=0 && e.relatedTarget==null) this.maybeQuote(); };
+      document.addEventListener('mouseout', this._onExit);
+    }
   }
 
-  requestPopup(name){
-    if(this._shown[name]) return;
-    this.setState(s=>{
-      if(s.popup===null){ this._shown[name]=true; return {popup:name}; }
-      if(s.popup===name || s.queue.indexOf(name)>=0) return {};
-      return {queue:s.queue.concat(name)};
-    });
+  maybeQuote(){
+    if(this._quoteTried) return;
+    this._quoteTried=true;
+    if(this.isSuppressed()) return;
+    this.setState({popup:'quote'});
   }
 
-  closePopup(){
-    this.setState(s=>{
-      if(s.queue.length>0){
-        const next=s.queue[0];
-        this._shown[next]=true;
-        return {popup:next, queue:s.queue.slice(1)};
-      }
-      return {popup:null};
-    });
+  isSuppressed(){
+    try{
+      const ts=parseInt(localStorage.getItem('lg_quote_seen')||'0',10);
+      return !!ts && (Date.now()-ts) < 7*24*60*60*1000;
+    }catch(e){ return false; }
   }
+
+  markSeen(){ try{ localStorage.setItem('lg_quote_seen', String(Date.now())); }catch(e){} }
+
+  closePopup(){ this.markSeen(); this.setState({popup:null}); }
 
   stopProp(e){ if(e&&e.stopPropagation) e.stopPropagation(); }
-
-  submitNews(e){
-    if(e&&e.preventDefault) e.preventDefault();
-    const g=(id)=>{ const el=document.getElementById(id); return el&&el.value?el.value.trim():''; };
-    const nome=g('lgNewsNome'), email=g('lgNewsEmail');
-    let t='Ciao! Vorrei ricevere aggiornamenti, promozioni e i prossimi eventi di Luxury Garden.';
-    if(nome) t+='\nNome: '+nome;
-    if(email) t+='\nEmail: '+email;
-    t+='\nE vorrei sapere la disponibilità per questo fine settimana.';
-    window.open('https://wa.me/3935151702003?text='+encodeURIComponent(t),'_blank','noopener');
-    this.setState({newsSent:true});
-  }
 
   componentWillUnmount(){
     if(this._onScroll) window.removeEventListener('scroll',this._onScroll);
@@ -675,13 +608,8 @@ class Component extends DCLogic {
       closeMenu:()=>this.closeMenu(),
       submitQuote:(e)=>this.submitQuote(e),
       showQuote:this.state.popup==='quote',
-      showScarcity:this.state.popup==='scarcity',
-      showNews:this.state.popup==='news',
-      newsSent:this.state.newsSent,
-      newsNotSent:!this.state.newsSent,
       closePopup:()=>this.closePopup(),
-      stop:(e)=>this.stopProp(e),
-      submitNews:(e)=>this.submitNews(e)
+      stop:(e)=>this.stopProp(e)
     };
   }
 }
