@@ -94,7 +94,7 @@
   </sc-if>
 
   <section style="position:relative;height:100vh;min-height:600px;width:100%;overflow:hidden;display:flex;align-items:center;justify-content:center;">
-    <video id="lgHeroImg" autoplay muted loop playsinline poster="uploads/LuxuryGarden.jpeg" style="position:absolute;top:-10%;left:-5%;width:110%;height:120%;object-fit:cover;object-position:center 42%;will-change:transform;transform:scale(1.08);">
+    <video id="lgHeroImg" autoplay muted loop playsinline preload="auto" src="uploads/kling_20260615_Image_to_Video_Anima_ques_3846_0.mp4" poster="uploads/LuxuryGarden.jpeg" style="position:absolute;top:-10%;left:-5%;width:110%;height:120%;object-fit:cover;object-position:center 42%;will-change:transform;transform:scale(1.08);">
       <source src="uploads/kling_20260615_Image_to_Video_Anima_ques_3846_0.mp4" type="video/mp4">
     </video>
     <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(10,26,20,0.42) 0%, rgba(10,26,20,0.18) 38%, rgba(10,26,20,0.30) 66%, rgba(10,26,20,0.72) 100%);"></div>
@@ -516,7 +516,18 @@ class Component extends DCLogic {
   componentDidMount(){
     const header=document.getElementById('lgHeader');
     const heroImg=document.getElementById('lgHeroImg');
-    if(heroImg&&heroImg.play){ heroImg.muted=true; const _p=heroImg.play(); if(_p&&_p.catch) _p.catch(()=>{}); }
+    const playHero=()=>{ if(!heroImg||!heroImg.play) return; heroImg.muted=true; heroImg.defaultMuted=true; heroImg.loop=true; const _p=heroImg.play(); if(_p&&_p.catch) _p.catch(()=>{}); };
+    if(heroImg){
+      heroImg.loop=true;
+      playHero();
+      heroImg.addEventListener('ended', ()=>{ try{ heroImg.currentTime=0; }catch(e){} const _p=heroImg.play(); if(_p&&_p.catch) _p.catch(()=>{}); });
+      heroImg.addEventListener('loadeddata', playHero);
+      heroImg.addEventListener('canplay', playHero);
+      const _kick=()=>{ playHero(); document.removeEventListener('click',_kick); document.removeEventListener('touchstart',_kick); document.removeEventListener('scroll',_kick); };
+      document.addEventListener('click',_kick,{once:true});
+      document.addEventListener('touchstart',_kick,{once:true,passive:true});
+      document.addEventListener('scroll',_kick,{once:true,passive:true});
+    }
     const onScroll=()=>{
       const y=window.scrollY||window.pageYOffset||0;
       if(header){
